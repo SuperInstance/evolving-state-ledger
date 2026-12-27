@@ -1,6 +1,6 @@
 [package]
 name = "evolving-state-ledger"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 description = "Constraint-native evolving state: budget law gamma+H=C, floor, deadband-with-carry writes, snap-timed checks, dirty-cell tracking for incremental (quilt-style) recompute"
