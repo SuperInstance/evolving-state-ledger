@@ -1,0 +1,10 @@
+[package]
+name = "evolving-state-ledger"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Constraint-native evolving state: budget law gamma+H=C, floor, deadband-with-carry writes, snap-timed checks, dirty-cell tracking for incremental (quilt-style) recompute"
+repository = "https://github.com/SuperInstance/evolving-state-ledger"
+keywords = ["ledger","conservation","deadband","state","incremental"]
+categories = ["science","mathematics","data-structures"]
+[dependencies]
