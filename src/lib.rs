@@ -192,7 +192,7 @@ impl LedgerState {
             if (new - old).abs() > 1e-12 { self.dirty.insert(i); }
         }
         self.x = cand;
-        for c in &mut self.carry { *c = 0.0; }
+        self.carry.fill(0.0);
         self.counters.writes += 1;
         Outcome::Written { projected }
     }

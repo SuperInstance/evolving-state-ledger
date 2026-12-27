@@ -1,2 +1,4 @@
 target/
 Cargo.lock
+publish.log
+publish-finisher.sh
